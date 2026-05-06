@@ -113,12 +113,23 @@ export default function TabPedidos({
             value={buscarPersona}
             onChange={(e) => setBuscarPersona(e.target.value)}
           />
-          <input
-            type="date"
-            className="border border-gray-200 rounded-lg px-3 py-1.5 text-sm focus:outline-none focus:ring-2 focus:ring-pink-300"
-            value={filtroFecha}
-            onChange={(e) => setFiltroFecha(e.target.value)}
-          />
+          <div className="flex items-center gap-1">
+            <input
+              type="date"
+              className="border border-gray-200 rounded-lg px-3 py-1.5 text-sm focus:outline-none focus:ring-2 focus:ring-pink-300"
+              value={filtroFecha}
+              onChange={(e) => setFiltroFecha(e.target.value)}
+            />
+            {filtroFecha && (
+              <button
+                onClick={() => setFiltroFecha('')}
+                className="text-gray-400 hover:text-gray-600 px-1.5 py-1.5 rounded-lg hover:bg-gray-100 transition-colors text-sm leading-none"
+                title="Limpiar fecha"
+              >
+                ✕
+              </button>
+            )}
+          </div>
           <select
             className="border border-gray-200 rounded-lg px-3 py-1.5 text-sm focus:outline-none focus:ring-2 focus:ring-pink-300"
             value={filtroProducto}
