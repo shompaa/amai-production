@@ -1,4 +1,6 @@
 export type EstadoPago = 'sin_pagar' | 'parcial' | 'pagado';
+export type Tab = 'pedidos' | 'produccion' | 'gastos' | 'productos';
+export type FiltroEstado = 'todos' | 'pagado' | 'parcial' | 'sin_pagar';
 
 export interface ProductoCatalogo {
   id: string;
