@@ -25,6 +25,7 @@
     "zustand": "^5.0.13"
   },
   "devDependencies": {
+    "@vite-pwa/astro": "^1.2.0",
     "typescript": "^6.0.3"
   }
 }
