@@ -224,7 +224,7 @@ export default function App() {
               <button
                 key={t}
                 onClick={() => setTab(t)}
-                className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-colors whitespace-nowrap flex-shrink-0 ${
+                className={`px-3 py-1.5 rounded-lg text-xs font-medium transition-colors whitespace-nowrap shrink-0 ${
                   tab === t ? 'bg-pink-500 text-white' : 'text-gray-600 hover:bg-gray-100'
                 }`}
               >
