@@ -6,6 +6,8 @@ import tailwindcss from '@tailwindcss/vite';
 
 // https://astro.build/config
 export default defineConfig({
+  site: 'https://shompaa.github.io',
+  base: '/amai-production',
   output: 'static',
   integrations: [react()],
   vite: {
